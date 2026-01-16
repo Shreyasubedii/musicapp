@@ -1,0 +1,27 @@
+using the command "Python3 -m venv venv" to create a virtual enviroment inside folder named venv
+Python 3 is the interpretor we are using
+-m venv tells python to run the venv module as a script 
+The last venv is name of directory where virtual environment will be created. You can also name it anything else. 
+
+
+Now, to activate the virtual environment, we type "source ./venv/bin/activate" for ios and ".\venv\Scripts\Activate.ps1" for windows
+where, source is a command used to execute the contents of a script, rest of it is a path used to activate the virtual enviroment
+(Here, the "bin" content said in tutorial is actually under "scripts")
+
+
+pip3 install fastapi. (to install fastapi)
+
+fastapi dev main.py
+To go to the docs: http://localhost:8000/docs or http://localhost:8000/redoc
+
+
+We cannot send post request from our browser so what we do is open thunder client which allows us to send http request 
+(Research on pydantic, thunder client and fast api functionality, postgre sql db, sql alchemy)
+
+SQL alchemy-> Helps us connect backend framework to external database 
+
+ctrl + c to make the server stop running 
+
+To start the server:  .\venv\Scripts\Activate.ps1 and then fastapi dev main.py
+pip install SQLAlchemy
+pip install psycopg2-binary
